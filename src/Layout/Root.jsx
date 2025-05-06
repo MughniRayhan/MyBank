@@ -6,8 +6,12 @@ import Footer from '../Components/Footer/Footer'
 function Root() {
   return (
     <div>
+        <header>
         <Navbar/>
-        <Outlet/>
+        </header>
+       <main>
+       <Outlet/>
+       </main>
         <Footer/>
     </div>
   )
