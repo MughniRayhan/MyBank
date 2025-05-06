@@ -24,7 +24,7 @@ const articles = [
 
 const LatestNews = () => {
   return (
-    <section className="py-16">
+    <section className="py-16 mt-[80px]">
       <div className="max-w-6xl mx-auto px-4">
         <h2 className="text-3xl font-bold mb-10 text-center">News & Announcements</h2>
         <div className="flex flex-wrap gap-8 justify-center items-center">

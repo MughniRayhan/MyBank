@@ -29,7 +29,7 @@ function Navbar() {
     </ul>
   </div>
   <div className="navbar-end flex gap-5">
-    <button className="btn btn-secondary">Login</button>
+    <button className="btn btn-secondary ">Login</button>
     <button className='btn btn-primary'>Register</button>
   </div>
 </nav>
