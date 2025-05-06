@@ -11,6 +11,8 @@ import Home from './Pages/Home/Home.jsx';
 import MyBills from './Pages/BillsPage/MyBills.jsx';
 import MyProfile from './Pages/Profile/MyProfile.jsx';
 import ErrorPage from './Pages/ErrorPage/ErrorPage.jsx';
+import Login from './Pages/Login/Login.jsx';
+import Register from './Pages/Register/Register.jsx';
 
 const router = createBrowserRouter([
   {
@@ -20,7 +22,9 @@ const router = createBrowserRouter([
       {index:true, path: '/', Component: Home},
       {path: '/bill', Component: MyBills},
       {path: '/profile', Component: MyProfile},
-      {path: '/*', Component: ErrorPage}
+      {path: '/*', Component: ErrorPage},
+      {path: '/login', Component: Login},
+      {path: '/register', Component: Register},
     ]
   },
 ]);
