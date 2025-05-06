@@ -10,6 +10,7 @@ import Root from './Layout/Root.jsx';
 import Home from './Pages/Home/Home.jsx';
 import MyBills from './Pages/BillsPage/MyBills.jsx';
 import MyProfile from './Pages/Profile/MyProfile.jsx';
+import ErrorPage from './Pages/ErrorPage/ErrorPage.jsx';
 
 const router = createBrowserRouter([
   {
@@ -18,7 +19,8 @@ const router = createBrowserRouter([
     children:[
       {index:true, path: '/', Component: Home},
       {path: '/bill', Component: MyBills},
-      {path: '/profile', Component: MyProfile}
+      {path: '/profile', Component: MyProfile},
+      {path: '/*', Component: ErrorPage}
     ]
   },
 ]);
