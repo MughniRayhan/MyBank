@@ -8,13 +8,17 @@ import {
 } from "react-router";
 import Root from './Layout/Root.jsx';
 import Home from './Pages/Home/Home.jsx';
+import MyBills from './Pages/BillsPage/MyBills.jsx';
+import MyProfile from './Pages/Profile/MyProfile.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
     children:[
-      {index:true, path: '/', Component: Home}
+      {index:true, path: '/', Component: Home},
+      {path: '/bill', Component: MyBills},
+      {path: '/profile', Component: MyProfile}
     ]
   },
 ]);
