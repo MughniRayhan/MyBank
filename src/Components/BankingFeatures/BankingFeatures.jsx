@@ -38,7 +38,7 @@ const BankingFeatures = () => {
             <div key={feature.id} className="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition">
               {feature.icon}
               <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-              <p className="text-accent text-sm">{feature.description}</p>
+              <p className="text-accent/[70%] text-sm">{feature.description}</p>
             </div>
           ))}
         </div>
