@@ -1,4 +1,3 @@
-// BankingFeatures.jsx
 import React from 'react';
 import { FaFileInvoice, FaUniversity, FaSyncAlt, FaChartLine } from 'react-icons/fa';
 

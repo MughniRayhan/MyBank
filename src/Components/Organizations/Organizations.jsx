@@ -1,4 +1,3 @@
-// OrganizationGrid.jsx
 import React from 'react';
 import { FaBolt, FaWater, FaBuilding } from 'react-icons/fa';
 
