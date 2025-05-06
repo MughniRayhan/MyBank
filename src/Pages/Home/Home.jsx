@@ -4,6 +4,7 @@ import Organizations from '../../Components/Organizations/Organizations'
 import BankingFeatures from '../../Components/BankingFeatures/BankingFeatures'
 import LatestNews from '../../Components/LatestNews/LatestNews'
 import Testimonials from '../../Components/Testimonials/Testimonials'
+import FaqBlog from '../../Components/FaqBlog/FaqBlog'
 
 function Home() {
   return (
@@ -13,6 +14,7 @@ function Home() {
       <BankingFeatures/>
       <LatestNews/>
       <Testimonials/>
+      <FaqBlog/>
     </div>
   )
 }
