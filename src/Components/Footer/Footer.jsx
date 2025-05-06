@@ -3,16 +3,16 @@ import { NavLink } from 'react-router'
 
 function Footer() {
   return (
-    <footer className='sm:py-[100px] py-10 bg-base-200 flex flex-col justify-center items-center gap-[32px] mt-[80px] '>
+    <footer className='sm:py-[100px] py-10 px-5 w-full bg-base-200 flex flex-col justify-center items-center gap-[32px] mt-[80px] '>
     {/* logo */}
     <h2 className='font-bold text-3xl'>My<span className='text-primary'>Bank</span></h2>
      
        {/* Menu */}
        <div className='flex justify-center items-center gap-[48px] text-[#0F0F0F]/[70%] 
-       font-medium text-lg pb-[32px] border-b border-b-[#0F0F0F]/[20%] w-[1061px]'>
-          <NavLink to='/' className='text-lg text-accent '>Home</NavLink>
-          <NavLink to='/bill' className='text-lg text-accent '>Bills Page</NavLink>
-          <NavLink to='/profile' className='text-lg text-accent '>My Profile</NavLink>
+       font-medium text-lg pb-[32px] border-b border-b-[#0F0F0F]/[20%] px-4 w-full text-center'>
+          <NavLink to='/' className='sm:text-lg text-base text-accent '>Home</NavLink>
+          <NavLink to='/bill' className='sm:text-lg text-base text-accent '>Bills Page</NavLink>
+          <NavLink to='/profile' className='sm:text-lg text-base text-accent '>My Profile</NavLink>
       </div>
       {/* social */}
      <div >

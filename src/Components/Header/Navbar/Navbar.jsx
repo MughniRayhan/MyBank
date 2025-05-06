@@ -8,7 +8,7 @@ function Navbar() {
    <li className='text-lg text-accent '><NavLink to='/profile'>My Profile</NavLink></li>
   </>
   return (
-    <nav className="navbar bg-base-100 shadow-sm px-8">
+    <nav className="navbar bg-base-100 shadow-sm sm:px-8 px-5">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -19,6 +19,7 @@ function Navbar() {
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
       {links}
       </ul>
+
     </div>
     <h2 className='font-bold text-3xl'>My<span className='text-primary'>Bank</span></h2>
   </div>
@@ -28,9 +29,9 @@ function Navbar() {
     {links}
     </ul>
   </div>
-  <div className="navbar-end flex gap-5">
-    <button className="btn btn-secondary ">Login</button>
-    <button className='btn btn-primary'>Register</button>
+  <div className="navbar-end flex sm:gap-5 gap-3">
+    <button className="sm:btn sm:btn-secondary  text-sm text-secondary cursor-pointer">Login</button>
+    <button className='sm:btn sm:btn-primary text-sm text-primary cursor-pointer'>Register</button>
   </div>
 </nav>
   )
