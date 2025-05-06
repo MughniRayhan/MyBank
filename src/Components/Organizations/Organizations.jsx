@@ -12,9 +12,9 @@ const organizations = [
 
 const Organizations = () => {
   return (
-    <section className="py-12 bg-base-100">
+    <section className="py-10 mt-[80px] bg-base-100">
       <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-2xl font-bold text-center mb-10">Pay Bills to Trusted Partners</h2>
+        <h2 className="text-3xl font-bold text-center mb-10">Pay Bills to Trusted Partners</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 ">
           {organizations.map((org, index) => (
             <div
