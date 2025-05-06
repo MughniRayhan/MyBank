@@ -1,8 +1,28 @@
 import React from 'react'
+import { NavLink } from 'react-router'
 
 function Footer() {
   return (
-    <div>Footer</div>
+    <footer className='sm:py-[100px] py-10 bg-base-200 flex flex-col justify-center items-center gap-[32px] mt-[80px] '>
+    {/* logo */}
+    <h2 className='font-bold text-3xl'>My<span className='text-primary'>Bank</span></h2>
+     
+       {/* Menu */}
+       <div className='flex justify-center items-center gap-[48px] text-[#0F0F0F]/[70%] 
+       font-medium text-lg pb-[32px] border-b border-b-[#0F0F0F]/[20%] w-[1061px]'>
+          <NavLink to='/' className='text-lg text-accent '>Home</NavLink>
+          <NavLink to='/bill' className='text-lg text-accent '>Bills Page</NavLink>
+          <NavLink to='/profile' className='text-lg text-accent '>My Profile</NavLink>
+      </div>
+      {/* social */}
+     <div >
+      <ul className="mt-[32px] flex justify-center items-center gap-[24px]">
+      <li><a href="https://www.facebook.com/mughni.rayhan.tisha"><img src="/images/facebook.png" alt="" className="w-[30px]"/></a></li>
+       <li><a href="https://github.com/MughniRayhan"><img src="/images/github.png" alt="" className="w-[30px]"/></a></li>
+       <li><a href="https://www.linkedin.com/in/mughni-rayhan-1aa587317/"><img src="/images/linkedIn.png" alt="" className="w-[30px]"/></a></li>
+      </ul>
+     </div>
+  </footer>
   )
 }
 

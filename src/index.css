@@ -18,3 +18,8 @@ nav a.active {
   text-decoration: underline;
   font-weight: 500;
 }
+
+footer a.active {
+  text-decoration: underline;
+  font-weight: 500;
+}
