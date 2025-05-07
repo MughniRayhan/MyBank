@@ -19,7 +19,7 @@ function Register() {
     const regularExpression = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
     if (!regularExpression.test(password)) {
       setErrorMsg('Must have an Uppercase letter, a Lowercase Letter and Length must be at least 6 character');
-      return errorMsg;
+      return ;
     }
     
      setSuccess(false);
@@ -41,16 +41,8 @@ function Register() {
 
   const handleSigninWithGoogle = (e) =>{
     e.preventDefault();
-    signinWithGoogle()
-    .then((result) => {
-      const user = result.user;
-      setUser(user);
-      setSuccess(true);
-    })
-    .catch((error) => {
-      const errorMessage = error.message;
-      setErrorMsg(errorMessage);
-    });
+    signinWithGoogle(setSuccess,setErrorMsg);
+    
   }
   return (
     <div  className=' flex justify-center items-center min-h-screen bg-base-200'>

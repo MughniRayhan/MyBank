@@ -2,7 +2,7 @@ import React from 'react'
 import { useState } from 'react'
 import { createContext } from 'react'
 import app from '../Firebase/firebase.config';
-import { getAuth, createUserWithEmailAndPassword, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "firebase/auth";
+import { getAuth, createUserWithEmailAndPassword, GoogleAuthProvider, signInWithPopup,signInWithEmailAndPassword, onAuthStateChanged } from "firebase/auth";
 import { useEffect } from 'react';
 export const AuthContext = createContext()
 
@@ -17,8 +17,21 @@ function AuthProvider({children}) {
         return createUserWithEmailAndPassword(auth, email, password);
     }
 
-    const signinWithGoogle=()=>{
-       return signInWithPopup(auth, provider);
+    const signIn = (email, password) =>{
+        return signInWithEmailAndPassword(auth, email, password)
+    }
+
+    const signinWithGoogle=(setSuccess,setErrorMsg)=>{
+       return (signInWithPopup(auth, provider)
+       .then((result) => {
+        const user = result.user;
+        setUser(user);
+        setSuccess(true);
+      })
+      .catch((error) => {
+        const errorMessage = error.message;
+        setErrorMsg(errorMessage);
+      }));
     }
 
     useEffect(()=>{
@@ -35,6 +48,7 @@ function AuthProvider({children}) {
         setUser,
         createUser,
         signinWithGoogle,
+        signIn,
     }
  
   return <AuthContext value={authData}>
