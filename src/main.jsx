@@ -1,4 +1,4 @@
-import { StrictMode } from 'react'
+import { StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
@@ -15,6 +15,7 @@ import Login from './Pages/Login/Login.jsx';
 import Register from './Pages/Register/Register.jsx';
 import AuthProvider from './Provider/AuthProvider.jsx';
 import UpdateProfile from './Components/UpdatedProfile/UpdateProfile.jsx';
+import Loader from './Components/Loader/Loader.jsx';
 
 const router = createBrowserRouter([
   {
@@ -22,7 +23,7 @@ const router = createBrowserRouter([
     Component: Root,
     children:[
       {index:true, path: '/', Component: Home},
-      {path: '/bill', Component: MyBills},
+      {path: '/bill', element:<Suspense fallback={<Loader/>}><MyBills/></Suspense>},
       {path: '/profile', Component: MyProfile},
       {path: '/*', Component: ErrorPage},
       {path: '/login', Component: Login},

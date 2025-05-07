@@ -1,0 +1,84 @@
+[
+    {
+      "id": 1,
+      "bill_type": "electricity",
+      "icon": "/images/desco.png",
+      "organization": "DESCO",
+      "amount": 1890,
+      "date": "2025-03-22T06:57:58.110Z"
+    },
+    {
+      "id": 2,
+      "bill_type": "gas",
+      "icon": "/images/tista.png",
+      "organization": "Tista",
+      "amount": 1488,
+      "date": "2025-03-28T06:57:58.110Z"
+    },
+    {
+        "id": 3,
+        "bill_type": "internet",
+        "icon": "/images/bdcom.png",
+        "organization": "BDCOM",
+        "amount": 1200,
+        "date": "2025-04-10T12:00:00.000Z"
+      },
+    {
+      "id": 4,
+      "bill_type": "water",
+      "icon": "/images/wasa.png",
+      "organization": "WASA",
+      "amount": 620,
+      "date": "2025-04-02T10:00:00.000Z"
+    },
+   
+    {
+      "id": 5,
+      "bill_type": "credit card",
+      "icon": "/images/city.png",
+      "organization": "City Bank",
+      "amount": 5600,
+      "date": "2025-04-15T18:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "bill_type": "tuition",
+      "icon": "/images/du.png",
+      "organization": "Dhaka University",
+      "amount": 25000,
+      "date": "2025-04-01T08:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "bill_type": "electricity",
+      "icon": "/images/nesco.png",
+      "organization": "NESCO",
+      "amount": 1735,
+      "date": "2025-03-29T09:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "bill_type": "gas",
+      "icon": "/images/bg.png",
+      "organization": "Bakhrabad",
+      "amount": 990,
+      "date": "2025-04-06T11:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "bill_type": "water",
+      "icon": "/images/cwasa.png",
+      "organization": "Chattogram WASA",
+      "amount": 700,
+      "date": "2025-04-03T07:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "bill_type": "credit card",
+      "icon": "/images/sc.png",
+      "organization": "Standard Chartered",
+      "amount": 10500,
+      "date": "2025-04-20T17:00:00.000Z"
+    }
+  ]
+  
