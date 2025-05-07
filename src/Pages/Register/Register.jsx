@@ -6,6 +6,7 @@ import { AuthContext } from '../../Provider/AuthProvider';
 
 function Register() {
   const {createUser,setUser,user,signinWithGoogle} = use(AuthContext)
+   const [success,setSuccess] = useState(false);
   const [errorMsg,setErrorMsg] = useState('');
 
   const handleRegister = (e) =>{
@@ -21,6 +22,7 @@ function Register() {
       return errorMsg;
     }
     
+     setSuccess(false);
     setErrorMsg('');
 
     createUser(email,password)
@@ -28,6 +30,7 @@ function Register() {
       // Signed up 
       const user = result.user;
       setUser(user);
+      setSuccess(true);
     })
     .catch((error) => {
       const errorMessage = error.message;
@@ -42,6 +45,7 @@ function Register() {
     .then((result) => {
       const user = result.user;
       setUser(user);
+      setSuccess(true);
     })
     .catch((error) => {
       const errorMessage = error.message;
@@ -77,7 +81,7 @@ function Register() {
       <p className='text-gray-500 text-sm mt-2 '>Already have an account? Please <Link to='/login' className='text-blue-500 underline'>Login</Link></p>
       </form>
      {
-     user && 
+     success && 
      <p className='text-green-600 text-center font-semibold text-base'>Successfully User Created</p>
      }
 
