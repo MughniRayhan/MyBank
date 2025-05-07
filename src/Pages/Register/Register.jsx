@@ -39,8 +39,7 @@ function Register() {
   
   }
 
-  const handleSigninWithGoogle = (e) =>{
-    e.preventDefault();
+  const handleSigninWithGoogle = () =>{
     signinWithGoogle(setSuccess,setErrorMsg);
     
   }

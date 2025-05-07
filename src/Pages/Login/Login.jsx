@@ -21,7 +21,6 @@ function Login() {
     .then((result) => {
       // Sign in
       const user = result.user;
-      setUser(user);
       setSuccess(true);
     })
     .catch((error) => {
@@ -31,10 +30,8 @@ function Login() {
   
   }
 
-  const handleSigninWithGoogle = (e) =>{
-    e.preventDefault();
+  const handleSigninWithGoogle = () =>{
     signinWithGoogle(setSuccess,setErrorMsg);
-    
   }
 
 
