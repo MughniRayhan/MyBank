@@ -14,6 +14,7 @@ import ErrorPage from './Pages/ErrorPage/ErrorPage.jsx';
 import Login from './Pages/Login/Login.jsx';
 import Register from './Pages/Register/Register.jsx';
 import AuthProvider from './Provider/AuthProvider.jsx';
+import UpdateProfile from './Components/UpdatedProfile/UpdateProfile.jsx';
 
 const router = createBrowserRouter([
   {
@@ -26,6 +27,7 @@ const router = createBrowserRouter([
       {path: '/*', Component: ErrorPage},
       {path: '/login', Component: Login},
       {path: '/register', Component: Register},
+      {path: '/update-profile', Component: UpdateProfile}
     ]
   },
 ]);

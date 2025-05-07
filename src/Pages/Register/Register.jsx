@@ -5,7 +5,7 @@ import { Link } from 'react-router';
 import { AuthContext } from '../../Provider/AuthProvider';
 
 function Register() {
-  const {createUser,setUser,user,signinWithGoogle} = use(AuthContext)
+  const {createUser,setUser,updateUser,signinWithGoogle} = use(AuthContext)
    const [success,setSuccess] = useState(false);
   const [errorMsg,setErrorMsg] = useState('');
 
@@ -29,7 +29,15 @@ function Register() {
     .then((result) => {
       // Signed up 
       const user = result.user;
-      setUser(user);
+      updateUser({displayName:name,  photoURL: photoUrl })
+      .then(()=>{
+        setUser({...user,displayName:name,  photoURL: photoUrl});
+      })
+      .catch((error)=>{
+        setErrorMsg(error.message);
+        setUser(user);
+      })
+      
       setSuccess(true);
     })
     .catch((error) => {
