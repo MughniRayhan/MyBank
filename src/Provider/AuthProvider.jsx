@@ -11,7 +11,7 @@ const provider = new GoogleAuthProvider();
 const auth = getAuth(app);
 function AuthProvider({children}) {
     const [user,setUser] = useState(null);
-    console.log(user)
+    const [balance,setBalance] = useState( 10000 );
 
     const createUser = (email,password) =>{
         return createUserWithEmailAndPassword(auth, email, password);
@@ -59,6 +59,8 @@ function AuthProvider({children}) {
         signIn,
         logOut,
         updateUser,
+        balance,
+        setBalance,
     }
  
   return <AuthContext value={authData}>

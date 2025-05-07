@@ -3,7 +3,7 @@ import { NavLink } from 'react-router'
 
 function Footer() {
   return (
-    <footer className='sm:py-[100px] py-10 px-5 w-full bg-base-200 flex flex-col justify-center items-center gap-[32px] mt-[80px] '>
+    <footer className='sm:py-[100px] py-10 px-5 w-full bg-base-300 flex flex-col justify-center items-center gap-[32px] border-t border-gray-300 '>
     {/* logo */}
     <h2 className='font-bold text-3xl'>My<span className='text-primary'>Bank</span></h2>
      

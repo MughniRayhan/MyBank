@@ -1,4 +1,5 @@
 import React, { use } from 'react'
+import { Link } from 'react-router';
 const billPromise = fetch("/billsdata.json").then((res)=>res.json())
 function MyBills() {
   const bills = use(billPromise);
@@ -13,7 +14,7 @@ function MyBills() {
           <h4 className='italic  text-xl'>{b.bill_type}</h4>
           <p className='text-lg'>Amount: <span className='font-semibold'>{b.amount}</span></p>
           <p className='text-lg text-center'>Due Date: <span className='text-red-500'>{b.date}</span></p>
-            <button className='btn btn-primary hover:shadow duration-200 '>Pay Bill</button>
+          <Link to={`/bill/${b.id}`}><button className='btn btn-primary hover:shadow duration-200 '>Pay Bill</button></Link>
         </div>)
       }
     </div>

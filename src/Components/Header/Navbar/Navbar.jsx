@@ -5,8 +5,7 @@ import { AuthContext } from '../../../Provider/AuthProvider'
 import { useState } from 'react';
 
 function Navbar() {
-  const {user,logOut,setUser} = use(AuthContext);
-  const [balance,setBalance] = useState( 10000 );
+  const {user,logOut,balance} = use(AuthContext);
   const handleLogOut = () =>{
     logOut()
       .then((result) => {

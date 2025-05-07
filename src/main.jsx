@@ -16,6 +16,7 @@ import Register from './Pages/Register/Register.jsx';
 import AuthProvider from './Provider/AuthProvider.jsx';
 import UpdateProfile from './Components/UpdatedProfile/UpdateProfile.jsx';
 import Loader from './Components/Loader/Loader.jsx';
+import BillDetails from './Components/BillDetails/BillDetails.jsx';
 
 const router = createBrowserRouter([
   {
@@ -28,7 +29,8 @@ const router = createBrowserRouter([
       {path: '/*', Component: ErrorPage},
       {path: '/login', Component: Login},
       {path: '/register', Component: Register},
-      {path: '/update-profile', Component: UpdateProfile}
+      {path: '/update-profile', Component: UpdateProfile},
+      {path: '/bill/:id', Component: BillDetails, loader: ()=> fetch("/billsdata.json"),}
     ]
   },
 ]);
