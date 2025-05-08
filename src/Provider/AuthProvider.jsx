@@ -11,16 +11,19 @@ const provider = new GoogleAuthProvider();
 const auth = getAuth(app);
 function AuthProvider({children}) {
     const [user,setUser] = useState(null);
+    const [loading,setLoading] = useState(true);
     const [balance,setBalance] = useState( 10000 );
      const [paidBills, setPaidBills] = useState([]);
       const [billData, setBillData] = useState([]);
       const [filteredType,setFilteredType] = useState([])
 
     const createUser = (email,password) =>{
+      setLoading(true);
         return createUserWithEmailAndPassword(auth, email, password);
     }
 
     const signIn = (email, password) =>{
+      setLoading(true);
         return signInWithEmailAndPassword(auth, email, password)
     }
 
@@ -48,6 +51,7 @@ function AuthProvider({children}) {
     useEffect(()=>{
        const unSubscribe = onAuthStateChanged(auth, (currentUser) => {
            setUser(currentUser);
+           setLoading(false);
           });
          return ()=>{
              unSubscribe();
@@ -69,7 +73,9 @@ function AuthProvider({children}) {
         billData,
         setBillData,
         filteredType,
-        setFilteredType
+        setFilteredType,
+        loading,
+        setLoading
     }
  
   return <AuthContext value={authData}>

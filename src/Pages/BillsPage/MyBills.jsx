@@ -7,11 +7,9 @@ function MyBills() {
   const bills = use(billPromise);
 const {paidBills, filteredType, setFilteredType} = use(AuthContext);
 const {type} = filteredType;
-console.log(type)
   const [disabled,setDisabled] = useState(false);
  
   const filteredTypeData = bills.filter(f=>f.bill_type === type)
-  console.log(filteredTypeData)
   return (
     <div className='sm:px-[160px] px-4 py-10 grid grid-cols-1 gap-4 bg-base-200'>
       {filteredTypeData.length>0 ? 

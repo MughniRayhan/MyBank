@@ -8,10 +8,9 @@ function BillDetails() {
     const navigate = useNavigate();
     const {setBalance,paidBills, setPaidBills,billData, setBillData} = use(AuthContext);
    
- console.log(data)
+ 
     useEffect(()=>{
         const filterData = data.filter(d=>d.id == id);
-        console.log("f",filterData)
         setBillData(filterData);
 
     },[data,id]);
@@ -39,8 +38,8 @@ function BillDetails() {
                 onClick={()=>{
                   setBalance(`balance-${bill.amount}`);
                   if (!paidBills.includes(billData.id)) {
-                    setPaidBills([...paidBills, bill.id]); // mark bill as paid
-                    navigate('/bill'); // redirect after paying
+                    setPaidBills([...paidBills, bill.id]); 
+                    navigate('/bill'); 
                   }
                   }} 
                   disabled={paidBills.includes(billData.id)}

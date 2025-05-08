@@ -17,20 +17,48 @@ import AuthProvider from './Provider/AuthProvider.jsx';
 import UpdateProfile from './Components/UpdatedProfile/UpdateProfile.jsx';
 import Loader from './Components/Loader/Loader.jsx';
 import BillDetails from './Components/BillDetails/BillDetails.jsx';
+import PrivateRoute from './Provider/PrivateRoute.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
     children:[
-      {index:true, path: '/', Component: Home},
-      {path: '/bill', element:<Suspense fallback={<Loader/>}><MyBills/></Suspense>},
-      {path: '/profile', Component: MyProfile},
-      {path: '/*', Component: ErrorPage},
-      {path: '/login', Component: Login},
-      {path: '/register', Component: Register},
-      {path: '/update-profile', Component: UpdateProfile},
-      {path: '/bill/:id', Component: BillDetails, loader: ()=> fetch("/billsdata.json"),}
+      {
+        index:true, 
+        path: '/', 
+        Component: Home
+      },
+      {
+        path: '/bill', 
+        element: <PrivateRoute><Suspense fallback={<Loader/>}><MyBills/></Suspense></PrivateRoute>
+      },
+      {
+        path: '/profile', 
+        element: <PrivateRoute><MyProfile/></PrivateRoute>
+      },
+      {
+        path: '/*', 
+        Component: ErrorPage
+      },
+      {
+        path: '/login', 
+        Component: Login
+      },
+      {
+        path: '/register', 
+        Component: Register
+      },
+      {
+        path: '/update-profile', 
+        Component: UpdateProfile
+      },
+      {
+        path: '/bill/:id', 
+        Component: BillDetails, 
+        loader: ()=> fetch("/billsdata.json"),
+        hydrateFallbackElement: <Loader/>
+      }
     ]
   },
 ]);

@@ -1,14 +1,15 @@
 import React from 'react'
 import { use } from 'react';
 import { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../Provider/AuthProvider';
 
 function Register() {
   const {createUser,setUser,updateUser,signinWithGoogle} = use(AuthContext)
    const [success,setSuccess] = useState(false);
   const [errorMsg,setErrorMsg] = useState('');
-
+ const location = useLocation();
+ const navigate = useNavigate()
   const handleRegister = (e) =>{
     e.preventDefault();
     const name = e.target.name.value;
@@ -39,6 +40,7 @@ function Register() {
       })
       
       setSuccess(true);
+      navigate(`${location.state? location.state : '/'}`)
     })
     .catch((error) => {
       const errorMessage = error.message;

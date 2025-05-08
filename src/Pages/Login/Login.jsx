@@ -1,13 +1,14 @@
 import React, { useState } from 'react'
 import { use } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../Provider/AuthProvider';
 
 function Login() {
-  const {signinWithGoogle,user,setUser, signIn} = use(AuthContext);
+  const {signinWithGoogle,user,setUser, signIn,updateUser} = use(AuthContext);
+  const location = useLocation();
  const [success,setSuccess] = useState(false);
    const [errorMsg,setErrorMsg] = useState('');
-
+  const navigate = useNavigate();
    const handleLogin = (e) =>{
     e.preventDefault();
     const email = e.target.email.value;
@@ -21,7 +22,16 @@ function Login() {
     .then((result) => {
       // Sign in
       const user = result.user;
+      updateUser({displayName:user.name,  photoURL: user.photoURL })
+      .then(()=>{
+        setUser({...user,displayName:user.name,  photoURL: user.photoURL});
+      })
+      .catch((error)=>{
+        setErrorMsg(error.message);
+        setUser(user);
+      })
       setSuccess(true);
+      navigate(`${location.state? location.state : '/'}`)
     })
     .catch((error) => {
       const errorMessage = error.message;
