@@ -2,6 +2,7 @@ import React from 'react'
 import Slider from 'react-slick';
 import 'slick-carousel/slick/slick.css'
 import 'slick-carousel/slick/slick-theme.css'
+import { Link } from 'react-router';
 
 var settings = {
     dots: false,
@@ -11,7 +12,7 @@ var settings = {
     cssEase: "ease-in-out",
     slidesToScroll: 1,
     autoplay: true,
-    autoplaySpeed: 3500,
+    autoplaySpeed: 2500,
     pauseOnHover: true,
     pauseOnFocus: true,
 };
@@ -48,7 +49,7 @@ function Hero() {
                      <div className=' flex flex-col justify-center gap-4 ml-8 sm:pt-8   text-center sm:text-left order-2 sm:order-1   '>
                   <h1 className='text-2xl sm:text-6xl lg:text-7xl font-bold'>{data.title}</h1>
                   <p className='text-sm text-secondary py-4'>{data.description}</p>
-                 
+                <Link to='/bill'> <button className='btn btn-primary'>Pay Bill</button></Link>
                      </div>
                      <div className='order-1 sm:order-2'>
                          <img src={data.img}  alt="" className='w-[300px] h-[300px] sm:w-[450px] sm:h-[450px] object-contain '/>

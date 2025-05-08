@@ -51,7 +51,7 @@ const router = createBrowserRouter([
       },
       {
         path: '/update-profile', 
-        Component: UpdateProfile
+        element: <PrivateRoute><UpdateProfile/></PrivateRoute>
       },
       {
         path: '/bill/:id', 
