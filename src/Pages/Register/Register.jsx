@@ -50,7 +50,18 @@ function Register() {
   }
 
   const handleSigninWithGoogle = () =>{
-    signinWithGoogle(setSuccess,setErrorMsg);
+    signinWithGoogle()
+    .then((result) => {
+      const user = result.user;
+      setUser(user);
+      setSuccess(true);
+      navigate(`${location.state? location.state : '/'}`)
+
+    })
+    .catch((error) => {
+      const errorMessage = error.message;
+      setErrorMsg(errorMessage);
+    });
     
   }
   return (

@@ -7,7 +7,6 @@ function MyBills() {
   const bills = use(billPromise);
 const {paidBills, filteredType, setFilteredType} = use(AuthContext);
 const {type} = filteredType;
-  const [disabled,setDisabled] = useState(false);
  
   const filteredTypeData = bills.filter(f=>f.bill_type === type)
   return (
@@ -27,7 +26,7 @@ const {type} = filteredType;
           <p className='text-lg text-center'>Due Date: <span className='text-red-500'>{b.date}</span></p>
           <Link to={`/bill/${b.id}`}>
           <button 
-          onClick={()=>setDisabled(true)}
+         
           className='btn btn-primary hover:shadow duration-200 '
           
           >

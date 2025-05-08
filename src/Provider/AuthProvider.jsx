@@ -27,17 +27,8 @@ function AuthProvider({children}) {
         return signInWithEmailAndPassword(auth, email, password)
     }
 
-    const signinWithGoogle=(setSuccess,setErrorMsg)=>{
-       return (signInWithPopup(auth, provider)
-       .then((result) => {
-        const user = result.user;
-        setUser(user);
-        setSuccess(true);
-      })
-      .catch((error) => {
-        const errorMessage = error.message;
-        setErrorMsg(errorMessage);
-      }));
+    const signinWithGoogle=()=>{
+       return (signInWithPopup(auth, provider));
     }
 
     const logOut = () =>{
