@@ -2,10 +2,12 @@ import React from 'react'
 import { use } from 'react'
 import { Link, NavLink } from 'react-router'
 import { AuthContext } from '../../../Provider/AuthProvider'
-import { useState } from 'react';
-
+const billPromise = fetch("/billsdata.json").then((res)=>res.json())
 function Navbar() {
-  const {user,logOut,balance} = use(AuthContext);
+  const {user,logOut,balance,filteredType,
+    setFilteredType} = use(AuthContext);
+   const bills = use(billPromise);
+
   const handleLogOut = () =>{
     logOut()
       .then((result) => {
@@ -18,7 +20,22 @@ function Navbar() {
 
   const links = <>
    <li className='text-lg text-accent '><NavLink to='/'>Home</NavLink></li>
-   <li className='text-lg text-accent '><NavLink to='/bill'>Bills Page</NavLink></li>
+   <li className='text-lg text-accent '><NavLink to='/bill'>
+   {user ? 
+(
+  <div className="dropdown">
+    <div tabIndex={0} role="button">My Bills</div>
+    <ul tabIndex={0} className="dropdown-content menu bg-base-100 rounded-box z-10 w-52 p-2 shadow-sm">
+      {[...new Set(bills.map((b) => b.bill_type))].map((type, i) => (
+        <li key={i} onClick={()=>setFilteredType({type})}>{type}</li>
+      ))}
+    </ul>
+  </div>
+)
+: 
+'My Bills'
+}
+   </NavLink></li>
    <li className='text-lg text-accent '><NavLink to='/profile'>My Profile</NavLink></li>
   </>
   return (

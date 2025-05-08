@@ -14,6 +14,7 @@ function AuthProvider({children}) {
     const [balance,setBalance] = useState( 10000 );
      const [paidBills, setPaidBills] = useState([]);
       const [billData, setBillData] = useState([]);
+      const [filteredType,setFilteredType] = useState([])
 
     const createUser = (email,password) =>{
         return createUserWithEmailAndPassword(auth, email, password);
@@ -67,6 +68,8 @@ function AuthProvider({children}) {
         setPaidBills,
         billData,
         setBillData,
+        filteredType,
+        setFilteredType
     }
  
   return <AuthContext value={authData}>
