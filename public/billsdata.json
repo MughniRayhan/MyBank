@@ -5,7 +5,8 @@
       "icon": "/images/desco.png",
       "organization": "DESCO",
       "amount": 1890,
-      "date": "2025-03-22T06:57:58.110Z"
+      "date": "2025-03-22T06:57:58.110Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=SzgWowI3SyY2&format=png&color=000000"
     },
     {
       "id": 2,
@@ -13,7 +14,8 @@
       "icon": "/images/tista.png",
       "organization": "Tista",
       "amount": 1488,
-      "date": "2025-03-28T06:57:58.110Z"
+      "date": "2025-03-28T06:57:58.110Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=8045&format=png&color=000000"
     },
     {
         "id": 3,
@@ -21,7 +23,8 @@
         "icon": "/images/bdcom.png",
         "organization": "BDCOM",
         "amount": 1200,
-        "date": "2025-04-10T12:00:00.000Z"
+        "date": "2025-04-10T12:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=103413&format=png&color=000000"
       },
     {
       "id": 4,
@@ -29,7 +32,8 @@
       "icon": "/images/wasa.png",
       "organization": "WASA",
       "amount": 620,
-      "date": "2025-04-02T10:00:00.000Z"
+      "date": "2025-04-02T10:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=13101&format=png&color=000000"
     },
    
     {
@@ -38,7 +42,8 @@
       "icon": "/images/city.png",
       "organization": "City Bank",
       "amount": 5600,
-      "date": "2025-04-15T18:00:00.000Z"
+      "date": "2025-04-15T18:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=3EFzPFftonWA&format=png&color=000000"
     },
     {
       "id": 6,
@@ -46,7 +51,8 @@
       "icon": "/images/du.png",
       "organization": "Dhaka University",
       "amount": 25000,
-      "date": "2025-04-01T08:00:00.000Z"
+      "date": "2025-04-01T08:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=v3A929214emZ&format=png&color=000000"
     },
     {
       "id": 7,
@@ -54,7 +60,8 @@
       "icon": "/images/nesco.png",
       "organization": "NESCO",
       "amount": 1735,
-      "date": "2025-03-29T09:30:00.000Z"
+      "date": "2025-03-29T09:30:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=SzgWowI3SyY2&format=png&color=000000"
     },
     {
       "id": 8,
@@ -62,7 +69,8 @@
       "icon": "/images/bg.png",
       "organization": "Bakhrabad",
       "amount": 990,
-      "date": "2025-04-06T11:00:00.000Z"
+      "date": "2025-04-06T11:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=8045&format=png&color=000000"
     },
     {
       "id": 9,
@@ -70,7 +78,8 @@
       "icon": "/images/cwasa.png",
       "organization": "Chattogram WASA",
       "amount": 700,
-      "date": "2025-04-03T07:00:00.000Z"
+      "date": "2025-04-03T07:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=13101&format=png&color=000000"
     },
     {
       "id": 10,
@@ -78,7 +87,8 @@
       "icon": "/images/sc.png",
       "organization": "Standard Chartered",
       "amount": 10500,
-      "date": "2025-04-20T17:00:00.000Z"
+      "date": "2025-04-20T17:00:00.000Z",
+      "bill_icon": "https://img.icons8.com/?size=100&id=3EFzPFftonWA&format=png&color=000000"
     }
   ]
   
