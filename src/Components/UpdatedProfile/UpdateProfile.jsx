@@ -22,7 +22,8 @@ const handleUpdate = (e) =>{
 }
 
   return (
-    <div className='flex justify-center items-center flex-col py-20 gap-3'>
+   
+      <div className='flex justify-center items-center flex-col py-20 gap-3'>
       <img className='w-[200px] rounded-full' src={`${user ? user.photoURL : "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"}`} alt="" />
       <h3 className='font-semibold text-xl'>Name: {`${user? user.displayName : ''}`}</h3>
       <div className='card mt-5 bg-base-200'>

@@ -2,20 +2,23 @@ import React from 'react'
 import { use } from 'react'
 import { Link, NavLink } from 'react-router'
 import { AuthContext } from '../../../Provider/AuthProvider'
+import { toast } from 'react-toastify';
+
 const billPromise = fetch("/billsdata.json").then((res)=>res.json())
 function Navbar() {
-  const {user,logOut,balance,filteredType,
-    setFilteredType} = use(AuthContext);
+  const {user,setUser,logOut,balance,setFilteredType} = use(AuthContext);
    const bills = use(billPromise);
-
   const handleLogOut = () =>{
     logOut()
       .then((result) => {
-        alert("log out successfully");
+       toast.success("log out successfully");
+        setUser(null);
+       
 
       }).catch((error) => {
-        alert(error.message)
+        toast.error(error.message)
       });
+      
   }
 
   const links = <>
