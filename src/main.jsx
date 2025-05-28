@@ -55,7 +55,7 @@ const router = createBrowserRouter([
       },
       {
         path: '/bill/:id', 
-        Component: BillDetails, 
+        element: (<PrivateRoute><BillDetails/></PrivateRoute>), 
         loader: ()=> fetch("/billsdata.json"),
         hydrateFallbackElement: <Loader/>
       }

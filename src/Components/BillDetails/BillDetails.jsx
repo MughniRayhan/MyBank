@@ -36,7 +36,7 @@ function BillDetails() {
                 <p className='text-sm mt-3'>Due Date: <span className='text-red-500'>{bill.date}</span></p>
                 <button 
                 onClick={()=>{
-                  setBalance(`balance-${bill.amount}`);
+                  setBalance((prev)=>prev-`${bill.amount}`);
                   if (!paidBills.includes(billData.id)) {
                     setPaidBills([...paidBills, bill.id]); 
                     navigate('/bill'); 
